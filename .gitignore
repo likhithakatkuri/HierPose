@@ -1,0 +1,17 @@
+# Python / Virtual Environments
+.venv*/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data and model artifacts
+data/
+*.pkl
+*.pth
+*.mp4
+*.avi
+
+# System
+.vscode/
+.DS_Store
+Thumbs.db
